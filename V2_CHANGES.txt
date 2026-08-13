@@ -1,0 +1,19 @@
+BLOCK GRID V2
+
+Changes:
+- Dragged pieces now appear at full board-cell size instead of shrinking.
+- Dragged pieces are lifted above your thumb for much better visibility.
+- Placement coordinates now follow that lifted position.
+- If a placement will complete a row or column, the entire line highlights before you release.
+- Multiple simultaneous row/column clears are highlighted together.
+- Pieces alternate between blue and purple.
+- Placed blocks retain their piece color.
+- Dark/black app background retained.
+- Offline cache version bumped so GitHub Pages/iPhone loads the new build.
+
+Install as before:
+1. Replace ALL old files in the GitHub repo.
+2. Commit and wait for Pages deployment.
+3. Open online in Safari.
+4. Wait for OFFLINE Ready ✓.
+5. Add to Home Screen.

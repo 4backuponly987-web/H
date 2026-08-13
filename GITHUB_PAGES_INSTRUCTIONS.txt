@@ -1,0 +1,17 @@
+BLOCK GRID — OFFLINE GITHUB PAGES PWA
+
+1. Unzip this ZIP.
+2. Create a new PUBLIC GitHub repo, e.g. block-grid.
+3. Upload index.html, app.js, style.css, sw.js, manifest.webmanifest, icon-192.png, icon-512.png to the repo root.
+4. Settings → Pages.
+5. Source: Deploy from a branch.
+6. Branch: main.
+7. Folder: / (root).
+8. Save.
+9. Open the github.io URL in Safari while online.
+10. WAIT until the game says OFFLINE Ready ✓.
+11. Safari Share → Add to Home Screen.
+12. Open the Home Screen version once online and confirm Ready ✓.
+13. Close it, turn on Airplane Mode, and reopen it.
+
+This is an original block-puzzle game inspired by the general 8×8 block-placement genre, not a copy of Block Blast branding/artwork.
